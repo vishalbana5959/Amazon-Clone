@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.com. Spend less. Smile more.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/css/flag-icon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="x-icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <!--first nevigation bar start-->
+        <div id="nav_bar" class="navbar">
+
+            <!--for logo of amazon on the nevigation bar -->
+            <div id="nav_logo" class="nav_border">
+                <a href="#">
+                    <img src="Amazon_logo.svg" alt="amazon" height="30">
+                </a>
+
+            </div>
+
+            <!--for the second option on the nevigation bar to choose deliver location/country-->
+            <div id="location_country" class="nav_border">
+                <p id="deliverto">Deliver to</p>
+                <div id="country_and_locationIcon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p id="country">India</p>
+                </div>
+            </div>
+
+            <!--Drop down to select shoping field and search box and search button/icon-->
+            <div id="big_search_box">
+                <!--a drop down to select shoping field(computer, electronics, mens wearing, womens wearing, kitchen utensils)-->
+                <div id="select_shoping">
+                    <select name="shoping" id="shoping">
+                        <option value="All Departmen">All Departmen</option>
+                        <option value="computer">Computer</option>
+                        <option value="mens">mens</option>
+                    </select>
+                </div>
+
+                <!--input search box to take input-->
+                <div id="input_search">
+                    <input type="text" name="search" id="search" placeholder="  Search Amazon">
+                </div>
+
+                <!--a search icon/button to search-->
+                <div id="search_icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <!--selection of language with country flag-->
+            <div id="language" class="nav_border">
+                <!--to display flag-->
+                <div id="flag"><span class="flag-icon flag-icon-in"></span></div>
+
+                <!--a drop down to select language-->
+                <div id="En">
+                    <select name="language" id="lang">
+                        <option value="english">En</option>
+                        <option value="hindi">Hi</option>
+                    </select>
+                </div>
+            </div>
+
+            <!--sign in and account lists-->
+            <div id="signIn_and_accountLists" class="nav_border">
+                <div class="sign_in_and_returns">Hello, sign in</div>
+                <div class="account_list_and_orders">Account & Lists <i class="fa-solid fa-sort-down"></i></div>
+            </div>
+
+            <!--Returns and orders-->
+            <div id="nav_returns_and_orders" class="nav_border">
+                <div class="sign_in_and_returns">Returns</div>
+                <div class="account_list_and_orders">& Orders</div>
+            </div>
+
+            <!--Cart to store and collect shoped items-->
+            <div id="nav_cart" class="nav_border">
+                <div id="cart_icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <div id="cart">Cart</div>
+            </div>
+        </div>
+        <!--first nevigation bar end-->
+
+        <!--second nevigation bar/pannel start-->
+        <div id="nav_pannel" class="navbar">
+            <!--menu section-->
+            <div id="menu" class="nav_border">
+                <i class="fa-solid fa-bars"></i>
+                <div id="menu_options">All</div>
+            </div>
+
+            <!--options on the pannel-->
+            <div id="pannel">   <!--a box to store the box of pannel options-->
+                <div id="pannel_options">   <!--a box to store all the pannel options-->
+                    <div id="pannel_option_1" class="nav_border">Today's Deals</div>
+                    <div id="pannel_option_2" class="nav_border">Customer Services</div>
+                    <div id="pannel_option_3" class="nav_border">Registry</div>
+                    <div id="pannel_option_4" class="nav_border">Gift Cards</div>
+                    <div id="pannel_option_5" class="nav_border">Sell</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!--Ending of the header part/nevigation bar-->
+    <main>
+        <!--hero section of the website-->
+        <div id="hero_image">   <!--this box have a hero image/background image-->
+            <div id="box_inside_hero">
+                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.
+                <a href="#"> Click here to go to amazon.in</a></p>
+            </div>
+        </div>
+        <!--hero section ended-->
+
+        <!--shoping options by showing photos-->
+
+        <!--a horizontal div of 100% width to keep boxes for showing photos-->
+        <div class="shoping_by_box">
+
+            <!--first box, this box have four small photos for shoping options-->
+            <div id="shoping_box1" class="shoping_box_class">
+                <h2>Gaming accessories</h2> <!--a heading for shoping field-->
+
+                <div id="image_contain_box1" class="sub_box"> <!--a box to contain 2 boxes-->
+                    <div class="sub_box_inside"> <!--a box to show 2 photos-->
+                        <div id="image_box_1_1" class="image_box"><span>Headsets</span></div>
+                        <div id="image_box_1_2" class="image_box"><span>Keyboards</span></div>
+                    </div>
+                    <div class="sub_box_inside"> <!--a box to show another 2 photos-->
+                        <div id="image_box_1_3" class="image_box"><span>Computer mice</span></div>
+                        <div id="image_box_1_4" class="image_box"><span>Chairs</span></div>
+                    </div>
+                </div>
+
+                <!--a option to see more products that matches to the shoping field (which is shown on the heading)-->
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--second box for the same purpose and showing more options by photos-->
+            <div id="shoping_box2" class="shoping_box_class">
+                <h2>Shop gifts by recipient</h2>
+
+                <div id="image_contain_box2" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_2_1" class="image_box"><span>For him</span></div>
+                        <div id="image_box_2_2" class="image_box"><span>For her</span></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_2_3" class="image_box"><span>For kids</span></div>
+                        <div id="image_box_2_4" class="image_box"><span>For teens</span></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--box 3-->
+            <div id="shoping_box3" class="shoping_box_class">
+                <h2>Shop for your home essentials</h2>
+
+                <div id="image_contain_box3" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_3_1" class="image_box"><span>Cleaning Tools</span></div>
+                        <div id="image_box_3_2" class="image_box"><span>Home Storage</span></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_3_3" class="image_box"><span>Home Decor</span></div>
+                        <div id="image_box_3_4" class="image_box"><span>Bedding</span></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--box 4-->
+            <div id="shoping_box4" class="shoping_box_class">
+                <h2>Delightful deals for everyone</h2>
+
+                <div id="image_contain_box4" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_4_1" class="image_box"></div>
+                        <div id="image_box_4_2" class="image_box"></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_4_3" class="image_box"></div>
+                        <div id="image_box_4_4" class="image_box"></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--box 5-->
+            <div id="shoping_box5" class="shoping_box_class">
+                <h2>Deals in PCs</h2>
+
+                <div id="image_contain_box5" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_5_1" class="image_box"></div>
+                        <div id="image_box_5_2" class="image_box"></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_5_3" class="image_box"></div>
+                        <div id="image_box_5_4" class="image_box"></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--box 6-->
+            <div id="shoping_box6" class="shoping_box_class">
+                <h2>New home arrivals under $50</h2>
+
+                <div id="image_contain_box6" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_6_1" class="image_box"><span>Kitchen & dining</span></div>
+                        <div id="image_box_6_2" class="image_box"><span>Home improvement</span></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_6_3" class="image_box"><span>Decor</span></div>
+                        <div id="image_box_6_4" class="image_box"><span>Bedding & bath</span></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--box 7-->
+            <div id="shoping_box7" class="shoping_box_class">
+                <h2>Toys under $25</h2>
+
+                <div id="image_contain_box7" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_7_1" class="image_box"></div>
+                        <div id="image_box_7_2" class="image_box"></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_7_3" class="image_box"></div>
+                        <div id="image_box_7_4" class="image_box"></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+
+
+            <!--box 8-->
+            <div id="shoping_box8" class="shoping_box_class">
+                <h2>Shop deals in Fashion</h2>
+
+                <div id="image_contain_box8" class="sub_box">
+                    <div class="sub_box_inside">
+                        <div id="image_box_8_1" class="image_box"><span>Jeans under $50</span></div>
+                        <div id="image_box_8_2" class="image_box"><span>Tops under $25</span></div>
+                    </div>
+                    <div class="sub_box_inside">
+                        <div id="image_box_8_3" class="image_box"><span>Dresses under $30</span></div>
+                        <div id="image_box_8_4" class="image_box"><span>Shoes under $50</span></div>
+                    </div>
+                </div>
+
+                <div class="box_inside_see_more"><a href="#">See more</a></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- footer part of the website -->
+     <footer>
+        <div class="footer_pannel1">Back to top</div>
+
+        <!-- footer pannel 2 -->
+        <div id="footer_pannel2">
+            <div id="list1">
+                <ul>
+                    <li><p>Get to Know Us</p></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Amazon</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Amazon Devices</a></li>
+                    <li><a href="#">Amazon Science</a></li>
+                </ul>
+            </div>
+            <div id="list2">
+                <ul>
+                    <li><p>Make Money with Us</p></li>
+                    <li><a href="#">Sell products on Amazon</a></li>
+                    <li><a href="#">Sell on Amazon Business</a></li>
+                    <li><a href="#">Sell apps on Amazon</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                    <li><a href="#">Self-Publish with Us</a></li>
+                    <li><a href="#">Host an Amazon Hub</a></li>
+                    <li><a href="#">›See More Make Money with Us</a></li>
+                </ul>
+            </div>
+            <div id="list3">
+                <ul>
+                    <li><p>Amazon Payment Products</p></li>
+                    <li><a href="#">Amazon Business Card</a></li>
+                    <li><a href="#">Shop with Points</a></li>
+                    <li><a href="#">Reload Your Balance</a></li>
+                    <li><a href="#">Amazon Currency Converter</a></li>
+                </ul>
+            </div>
+            <div id="list4">
+                <ul>
+                    <li><p>Let Us Help You</p></li>
+                    <li><a href="#">Amazon and COVID-19</a></li>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Returns & Replacements</a></li>
+                    <li><a href="#">Manage Your Content and Devices</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- footer pannel 3 -->
+        <div id="footer_pannel3">
+            <a href="#"><img src="Amazon_logo.svg" alt="amazon" height="30"></a>
+            <div class="footer_pannel3_div">
+                <div id="footer_lanuage_option_div" class="footer-pannel3-boxes">
+                    <i class="fa-solid fa-globe"></i>
+                    <select name="language" id="footer_lanuage_option">
+                        <option value="English">English</option>
+                        <option value="Hindi">Hindi</option>
+                    </select>
+                </div>
+                <div id="footer_currency_div" class="footer-pannel3-boxes">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    <a href="#">&nbsp;currency</a>
+                </div>
+                <div id="footer_country_div" class="footer-pannel3-boxes">
+                    <span class="flag-icon flag-icon-in"></span>
+                    <a href="#">&nbsp;country</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer last pannel -->
+         <div id="footer_last_pannel">
+            <div class="footer_last_pannel_anchor_tags">
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Consumer Health Data Privacy Disclosure</a>
+                <a href="#">Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">&#169; 1996-2024, Amazon.com, Inc. or its affiliates</div>
+         </div>
+     </footer>
+</body>
+</html>
